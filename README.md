@@ -19,7 +19,7 @@ The platform allows students to report campus issues such as broken equipment, w
 - Backend and Database: Supabase
 - AI Integration: Gemini API or another compatible LLM API
 - Data Visualization: Recharts
-- Mapping: Leaflet and OpenStreetMap
+- Mapping: Leaflet and OpenStreetMa
 - Deployment: Vercel
 
 ## Goal
