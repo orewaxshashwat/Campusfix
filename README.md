@@ -24,6 +24,6 @@ The platform allows students to report campus issues such as broken equipment, w
 
 ## Goal
 
-To transform traditional campus complaint systems into an intelligent, transparent, and data-driven maintenance platform that improves issue reporting, prioritization, and resolution.
+To transform traditional campus complaint systems into an intelligent, transparent, and data-driven maintenance platform that improves issue reporting, prioritization, and resolutio
 
 *Built to explore practical applications of AI in smart infrastructure and campus management.*
